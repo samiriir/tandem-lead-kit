@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tandem Lead Kit — website starter</title><meta name="description" content="A lightweight open-source landing page with a Telegram enquiry form.">
+<link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><a class="brand" href="/" aria-label="Tandem Lead Kit homepage"><span class="mark">T</span> Tandem<span class="muted"> / Lead Kit</span></a><a class="nav" href="#contact" data-i="nav">Get in touch ↗</a><label class="lang"><span class="sr">Language</span><select id="lang"><option value="en">EN</option><option value="ru">RU</option><option value="uz">UZ</option></select></label></header>
+<main id="main">
+<section class="hero wrap"><div><p class="eyebrow" data-i="badge">OPEN SOURCE · SMALL BUSINESS</p><h1 data-i="title">Make your next customer feel welcome.</h1><p class="intro" data-i="intro">A fast, accessible starter website with enquiries delivered straight to Telegram.</p><a class="button" href="#contact" data-i="cta">Try the enquiry form ↗</a></div><div class="visual" aria-hidden="true"><div class="orbit"><span>01</span><i></i><span>02</span><strong>↗</strong></div><div class="ticket"><small>LEAD / 001</small><b>New enquiry</b><span class="pill">● Ready to respond</span></div></div></section>
+<section class="wrap features" aria-label="Features"><article><span>01 /</span><h2 data-i="f1">A clear offer</h2><p data-i="d1">Help visitors choose your service, without unnecessary pages.</p></article><article><span>02 /</span><h2 data-i="f2">Easy enquiries</h2><p data-i="d2">Receive names, contacts and requests with a server-side bot.</p></article><article><span>03 /</span><h2 data-i="f3">Built to adapt</h2><p data-i="d3">Three languages, mobile layout and no external frontend dependencies.</p></article></section>
+<section class="wrap contact" id="contact"><div><p class="eyebrow">02 / CONTACT</p><h2 data-i="formtitle">Tell us what you need.</h2><p data-i="formdesc">A short request is enough to begin the conversation.</p><p id="mode" role="status"></p></div>
+<form id="lead" method="post"><label><span data-i="name">Name</span><input name="name" required minlength="2" maxlength="80" autocomplete="name"></label><label><span data-i="contact">Email or Telegram username</span><input name="contact" required minlength="4" maxlength="120"></label><label><span data-i="request">Your request</span><textarea name="message" required minlength="5" maxlength="800" rows="4"></textarea></label><div class="trap" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div><label class="consent"><input type="checkbox" name="consent" required><span data-i="consent">I agree to send these details so the website operator can respond.</span></label><button type="submit" data-i="send">Send enquiry ↗</button><p id="result" role="status" aria-live="polite"></p></form></section>
+</main><footer class="wrap"><span>Tandem Lead Kit · MIT</span><span data-i="foot">Open template. Make it yours.</span></footer>
+</body></html>
